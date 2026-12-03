@@ -11,7 +11,7 @@ A React project demonstrating the use of **React Router Outlet** and **Layout Co
 
 **Topics Covered**
 - React Router DOM
-- Outlet
+- Outlet 
 - Layout Components
 - Nested Routing
 - Navigation
