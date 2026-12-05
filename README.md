@@ -5,7 +5,7 @@ This repository contains multiple React practice projects created while learning
 ---
 
 ## 📂 Projects Included
-
+ 
 ### 📁 RJS_Outlet_layout
 A React project demonstrating the use of **React Router Outlet** and **Layout Components** for creating reusable page layouts.
 
