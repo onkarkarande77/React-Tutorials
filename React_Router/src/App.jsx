@@ -10,7 +10,7 @@ import Nav from './Componemts/Nav';
 function App() {
 
   return (
-    <>
+    <> 
        <Router>
          {/* <Navbar/> */}
          <Nav/>
