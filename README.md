@@ -3,7 +3,7 @@
 This repository contains multiple React practice projects created while learning React fundamentals, routing, component communication, layouts, and database integration.
 
 ---
-
+ 
 ## 📂 Projects Included
  
 ### 📁 RJS_Outlet_layout
