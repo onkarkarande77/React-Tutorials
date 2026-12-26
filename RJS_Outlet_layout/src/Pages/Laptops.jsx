@@ -7,5 +7,5 @@ const Laptops = () => {
     </div>
   )
 }
-
+ 
 export default Laptops 
